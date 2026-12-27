@@ -117,9 +117,9 @@ kbd {
 }
 
 .hero { text-align: center; }
-.hero img { width: 7rem; height: 7rem; }
+.hero > img { width: 7rem; height: 7rem; }
 .stores { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 1rem; }
-.stores img { height: 2.75rem; display: block; }
+.stores img { height: 3rem; width: auto; display: block; }
 .button { display: inline-block; padding: 0.6rem 1.1rem; border: 1px solid var(--line); border-radius: 0.4rem; background: var(--panel); font-weight: 600; text-decoration: none; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1rem; }
 .cards div { padding: 0 1rem; border: 1px solid var(--line); border-radius: 0.5rem; }
@@ -131,7 +131,6 @@ kbd {
 }
 
 .calc-icon { vertical-align: middle; margin-right: 0.6rem; padding: 0.3rem; border-radius: 0.4rem; background: #1565c0; }
-.stores img.outlined { border: 1px solid #a6a6a6; border-radius: 0.35rem; }
 
 .platforms { display: flex; gap: 1.25rem; }
 .platforms a[aria-current] { font-weight: 600; text-decoration: none; }
@@ -139,4 +138,3 @@ kbd {
 .earlier summary { cursor: pointer; font-weight: 600; margin-top: 2.5rem; color: var(--accent); }
 .cards h3 { display: flex; align-items: center; }
 .cards h3 .calc-icon { flex-shrink: 0; }
-.stores img.outlined { height: 2.375rem; }
