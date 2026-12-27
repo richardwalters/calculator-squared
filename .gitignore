@@ -1,0 +1,11 @@
+*
+!*/
+!*.html
+!*.css
+!*.js
+!*.png
+!*.svg
+!README.md
+!LICENSE
+!.gitignore
+!.nojekyll

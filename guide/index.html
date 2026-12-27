@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>User guide · Calculator²</title>
+<meta name="description" content="How to use Calculator² for Windows, iOS and Android.">
+<link rel="icon" href="../assets/icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to the guide</a>
+<header class="site-header">
+  <a class="brand" href="../"><img src="../assets/icon.png" alt="" width="28" height="28">Calculator²</a>
+  <nav>
+    <a href="./" aria-current="page">User guide</a>
+    <a href="../whats-new/windows/">What's new</a>
+    <a href="../privacy/">Privacy</a>
+  </nav>
+</header>
+
+<div class="guide-layout">
+<aside class="toc">
+  <details>
+    <summary>Contents</summary>
+    <ol>
+      <li><a href="#find">Find it fast</a></li>
+      <li><a href="#basics">The basics</a></li>
+      <li><a href="#implicit">Skip the × key</a></li>
+      <li><a href="#history">History and memory</a></li>
+      <li><a href="#scientific">Scientific</a></li>
+      <li><a href="#programmer">Programmer</a></li>
+      <li><a href="#units">Unit converter</a></li>
+      <li><a href="#financial">Financial</a></li>
+      <li><a href="#currency">Currency converter</a></li>
+      <li><a href="#keyboard">Keyboard shortcuts</a></li>
+      <li><a href="#settings">Settings</a></li>
+      <li><a href="#help">Purchases and problems</a></li>
+    </ol>
+  </details>
+</aside>
+
+<main id="content">
+<h1>Calculator² user guide</h1>
+<p>This guide is based on the Windows app. Most things work the same way on iPhone and Android, and the differences are pointed out as you go.</p>
+<input type="search" id="search" class="search" placeholder="Search the guide, e.g. tax or memory" aria-label="Search the guide" hidden>
+<p id="search-status" role="status"></p>
+
+<section id="find" data-nosearch>
+<h2>Find it fast</h2>
+<h3>Scientific and everyday sums</h3>
+<ul>
+  <li><a href="#implicit">Multiply without pressing ×</a></li>
+  <li><a href="#entry-order">Enter sin, square root and other functions</a></li>
+  <li><a href="#angles">Switch between degrees and radians</a></li>
+  <li><a href="#constants">Use π and other constants</a></li>
+  <li><a href="#statistics">Find an average or standard deviation</a></li>
+  <li><a href="#percent">Use percentages</a></li>
+  <li><a href="#two-values">Use a function that needs two values</a></li>
+  <li><a href="#history">Reuse an earlier result</a></li>
+</ul>
+<h3>Converting</h3>
+<ul>
+  <li><a href="#programmer">Convert between decimal, hex and binary</a></li>
+  <li><a href="#units">Convert units</a></li>
+  <li><a href="#currency">Convert money</a></li>
+</ul>
+<h3>Financial</h3>
+<ul>
+  <li><a href="#tax">Add or remove tax</a></li>
+  <li><a href="#tvm">Work out a loan repayment or savings total</a></li>
+</ul>
+<h3>Making it yours</h3>
+<ul>
+  <li><a href="#settings">Change the number of decimal places</a></li>
+  <li><a href="#keyboard">Type a calculation on a keyboard</a></li>
+</ul>
+</section>
+
+<section id="basics">
+<h2>The basics</h2>
+<p>There are six calculators to choose from: <strong>Scientific</strong>, <strong>Basic</strong>, <strong>Programmer</strong>, <strong>Units</strong>, <strong>Financial</strong> and <strong>Currency</strong>. You can switch between them from the menu, and the app reopens the one you used last. The menu is also where you find <strong>Settings</strong> (the gear icon in Windows). In Windows you can also right-click the taskbar icon to open a particular calculator.</p>
+<p>In a wide window, extras such as functions, memory and history sit in a panel beside the keypad. In a narrow window, you can open them with buttons such as <kbd>Func.</kbd> and <kbd>Mem.</kbd>, or with the history button at the top.</p>
+
+<h3 id="clearing">Clearing</h3>
+<div class="scroll"><table>
+<thead><tr><th>Button</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><kbd>Clear</kbd></td><td>Clears everything so you can start again.</td></tr>
+<tr><td><kbd>CE</kbd></td><td>Clears only the number you are entering and keeps the rest of the calculation. This button is in Basic.</td></tr>
+<tr><td>Backspace</td><td>Deletes the last digit. Holding it down does the same as <kbd>CE</kbd>: on Windows in every calculator except Basic, and on Android in all of them.</td></tr>
+</tbody>
+</table></div>
+
+<h3 id="percent">Percentages</h3>
+<p><kbd>%</kbd> turns the number you just typed into that percentage of the number before the operator.</p>
+<div class="flow"><p><kbd>50</kbd> <kbd>+</kbd> <kbd>10</kbd> <kbd>%</kbd> <kbd>=</kbd> → <span class="result">55</span></p></div>
+<div class="flow"><p><kbd>200</kbd> <kbd>-</kbd> <kbd>15</kbd> <kbd>%</kbd> <kbd>=</kbd> → <span class="result">170</span></p></div>
+<div class="tip"><p>This applies to <kbd>×</kbd> and <kbd>÷</kbd> too: <kbd>200</kbd> <kbd>×</kbd> <kbd>10</kbd> <kbd>%</kbd> multiplies 200 by 20, giving 4,000. To find 10% of 200, use <kbd>200</kbd> <kbd>×</kbd> <kbd>0.1</kbd> <kbd>=</kbd>.</p></div>
+
+<h3 id="order">Order of operations and brackets</h3>
+<p>Multiplication and division happen before addition and subtraction.</p>
+<div class="flow"><p><kbd>1</kbd> <kbd>+</kbd> <kbd>2</kbd> <kbd>×</kbd> <kbd>3</kbd> <kbd>=</kbd> → <span class="result">7</span></p></div>
+<p>If you would rather calculate strictly from left to right, you can turn off <strong>Operator precedence</strong> in <a href="#settings">Settings</a>, and the answer above becomes 9. In Financial, Programmer and Scientific, you can group parts of a calculation with <kbd>(</kbd> and <kbd>)</kbd>. There's no need to close brackets before pressing <kbd>=</kbd>.</p>
+
+<h3 id="two-values">Functions that need two values</h3>
+<p>Some functions, such as <kbd>ⁿ√</kbd>, <kbd>logₓ</kbd>, <kbd>ⁿCᵣ</kbd> and the loan functions, need two values. Start by pressing the function. The <kbd>=</kbd> button changes to <kbd>;</kbd> so you can finish the first value and start the second.</p>
+<div class="flow">
+<p><kbd>ⁿ√</kbd> <kbd>27</kbd> <kbd>;</kbd> <kbd>3</kbd> <kbd>=</kbd> → <span class="result">3</span></p>
+<p class="shows">The line above the answer reads ⁿ√(27; 3) =</p>
+</div>
+<p>As you go, that line also shows you what to enter next.</p>
+
+<h3 id="copy">Copy and paste</h3>
+<p>In Windows, right-click the display (or touch and hold it) to copy or paste. <kbd>Ctrl</kbd> + <kbd>C</kbd> and <kbd>Ctrl</kbd> + <kbd>V</kbd> also work.</p>
+<div class="mobile"><p><strong>Android:</strong> touch and hold the display, or in Programmer the Dec, Hex, Oct or Bin line. <strong>iPhone:</strong> copy and paste isn't available.</p></div>
+</section>
+
+<section id="implicit">
+<h2>Skip the × key</h2>
+<p>Calculator² understands implicit multiplication. If you put a number next to a constant, function or bracket, they are multiplied for you, and a <strong>·</strong> shows where.</p>
+<div class="flow">
+<p><kbd>2</kbd> <kbd>π</kbd> <kbd>=</kbd> → <span class="result">6.2831853071796</span></p>
+<p class="shows">Shown as 2 · π =</p>
+</div>
+<div class="flow">
+<p><kbd>2</kbd> <kbd>(</kbd> <kbd>1</kbd> <kbd>+</kbd> <kbd>3</kbd> <kbd>)</kbd> <kbd>=</kbd> → <span class="result">8</span></p>
+<p class="shows">Shown as 2 · (1 + 3) =</p>
+</div>
+<div class="flow">
+<p><kbd>5</kbd> <kbd>sin</kbd> <kbd>30</kbd> <kbd>=</kbd> → <span class="result">2.5</span></p>
+<p class="shows">Shown as 5 · sin 30 =, with angles in degrees</p>
+</div>
+<p>The same applies to values from history and memory.</p>
+<div class="tip"><p>Implicit multiplication ranks the same as <kbd>×</kbd>, so <kbd>1</kbd> <kbd>÷</kbd> <kbd>2</kbd> <kbd>π</kbd> means (1 ÷ 2) × π. For 1 ÷ (2 × π), use brackets.</p></div>
+</section>
+
+<section id="history">
+<h2>History and memory</h2>
+<p><strong>History</strong> records each calculation you finish with <kbd>=</kbd>. Select an entry to use its result, including in the middle of a new calculation. In Scientific and Programmer, the <kbd>ans</kbd> function inserts the latest result.</p>
+<p><strong>Memory</strong> holds values you choose to keep:</p>
+<div class="scroll"><table>
+<thead><tr><th>Button</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td>Plus</td><td>Saves the displayed value.</td></tr>
+<tr><td>Minus</td><td>Saves the displayed value with its sign reversed.</td></tr>
+<tr><td>Sort</td><td>Orders the values. Press again to reverse.</td></tr>
+<tr><td>Delete</td><td>Removes all values.</td></tr>
+</tbody>
+</table></div>
+<p>Select a value to use it. In Windows, right-click an entry (or touch and hold it) to copy or delete just that one. The <strong>Delete</strong> button in History clears the whole list.</p>
+<div class="mobile"><p><strong>iPhone and Android:</strong> swipe an entry to delete it. Single entries can't be copied.</p></div>
+<p>History and memory are shared by all the calculators and are kept when you close the app. A greyed-out entry can't be used in the current calculator, for example a decimal in Programmer.</p>
+
+<h3 id="statistics">Statistics</h3>
+<p>In Scientific, Programmer and Financial, memory also works out results from your saved values. Select a result to use it in a calculation.</p>
+<ul>
+  <li><strong>Scientific:</strong> count, sum, product, mean (arithmetic, geometric, harmonic), median, mode, root mean square, sum of squares, sum of reciprocals, variance and standard deviation (population and sample).</li>
+  <li><strong>Programmer:</strong> the whole-number versions of most of these.</li>
+  <li><strong>Financial:</strong> <a href="#cashflow">net present value and internal rate of return</a>.</li>
+</ul>
+</section>
+
+<section id="scientific">
+<h2><img class="calc-icon" src="../assets/scientific.png" alt="" width="32" height="32">Scientific</h2>
+<h3 id="entry-order">Before or after the number?</h3>
+<p>In most cases you can enter a function the way you would say it.</p>
+<div class="scroll"><table>
+<thead><tr><th>Press the function</th><th>Functions</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td><strong>Before</strong> the number</td><td>sin, cos, tan and their relatives, √, ³√, ln, log, eⁿ, 2ⁿ, 10ⁿ</td><td><kbd>√</kbd> <kbd>9</kbd> <kbd>=</kbd> → 3</td></tr>
+<tr><td><strong>After</strong> the number</td><td>x², x³, x⁻¹, n!, ±, abs, ceil, floor, frac, d→r, r→d</td><td><kbd>5</kbd> <kbd>x²</kbd> <kbd>=</kbd> → 25</td></tr>
+</tbody>
+</table></div>
+<p>Because of <a href="#implicit">implicit multiplication</a>, <kbd>9</kbd> <kbd>√</kbd> means 9 · √9, not √9.</p>
+
+<h3 id="angles">Angles</h3>
+<p>Choose <kbd>DEG</kbd>, <kbd>RAD</kbd> or <kbd>GRAD</kbd> from the angle button. The choice is remembered.</p>
+
+<h3 id="large">Very large and very small numbers</h3>
+<p>Use <kbd>×10ⁿ</kbd> to enter a power of ten.</p>
+<div class="flow"><p><kbd>6.02</kbd> <kbd>×10ⁿ</kbd> <kbd>23</kbd> <kbd>=</kbd> → <span class="result">6.02E+23</span></p></div>
+<p><kbd>F↔E</kbd> switches the display between ordinary and scientific notation.</p>
+
+<h3 id="constants">Constants</h3>
+<p><kbd>Const.</kbd> lists over 125 mathematical and physical constants in groups. Select one to use it. <kbd>π</kbd> and <kbd>e</kbd> are also in the functions.</p>
+</section>
+
+<section id="programmer">
+<h2><img class="calc-icon" src="../assets/programmer.png" alt="" width="32" height="32">Programmer</h2>
+<p>Every value is shown as <strong>Dec</strong>, <strong>Hex</strong>, <strong>Oct</strong> and <strong>Bin</strong>. To type in a particular base, select its line. Keys that don't belong to that base are disabled.</p>
+<p>Programmer works with whole 64-bit numbers. Division discards the remainder; use <kbd>mod</kbd> to get it.</p>
+<div class="flow"><p><kbd>7</kbd> <kbd>÷</kbd> <kbd>2</kbd> <kbd>=</kbd> → <span class="result">3</span></p></div>
+<div class="scroll"><table>
+<thead><tr><th>Button</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td>And, Or, Xor, Not</td><td>Bitwise logic.</td></tr>
+<tr><td>ShL, ShR</td><td>Shift left or right. These need <a href="#two-values">two values</a>: the number, then how many places.</td></tr>
+<tr><td>RoL, RoR</td><td>Rotate the bits one place. Like <kbd>Not</kbd>, press these after the number.</td></tr>
+<tr><td>rand</td><td>A random number.</td></tr>
+</tbody>
+</table></div>
+<h3 id="bits">Bits and ASCII</h3>
+<p><kbd>Bits</kbd> shows all 64 bits; select a bit to flip it. <kbd>ASCII</kbd> shows the value as text. Type into the box, or select characters, to see their codes.</p>
+</section>
+
+<section id="units">
+<h2><img class="calc-icon" src="../assets/units.png" alt="" width="32" height="32">Unit converter</h2>
+<p>Choose the unit to convert from and the one to convert to, then type a value. Choosing a unit from a different category changes the other unit to match.</p>
+<div class="flow"><p><kbd>1</kbd> Celsius → Fahrenheit: <span class="result">33.8 °F</span></p></div>
+<p>The swap button (↑↓) switches the units round, and <strong>Favourites</strong> saves a pair and value. It works as it does in the <a href="#currency">currency converter</a>. In a wide Windows window, <a href="#constants">constants</a> are available here too.</p>
+<p>Categories: acceleration, angle, area, data, density, electric charge, electric dipole, energy, flow, force, frequency, fuel consumption, illuminance, length, luminance, mass (weight), power, pressure, radiation, temperature, time, torque, velocity (speed), viscosity (dynamic and kinematic) and volume.</p>
+</section>
+
+<section id="financial">
+<h2><img class="calc-icon" src="../assets/financial.png" alt="" width="32" height="32">Financial</h2>
+<h3 id="tax">Tax (such as VAT), markup and discount</h3>
+<p>Enter a price, then press the button you need. The amount added or removed appears above the answer.</p>
+<div class="flow"><p><kbd>100</kbd> <kbd>tax+</kbd> → <span class="result">120.00</span> (adds 20% tax)</p></div>
+<div class="flow"><p><kbd>120</kbd> <kbd>tax-</kbd> → <span class="result">100.00</span> (finds the price before 20% tax)</p></div>
+<div class="flow"><p><kbd>80</kbd> <kbd>markup</kbd> → <span class="result">112.00</span> (adds 40%)</p></div>
+<div class="flow"><p><kbd>80</kbd> <kbd>discount</kbd> → <span class="result">72.00</span> (takes off 10%)</p></div>
+<p>Those are the starting rates. Set your own in <kbd>Rates</kbd>.</p>
+
+<h3 id="rates">Interest rate settings</h3>
+<p>Before using the loan (including mortgage), savings and investment functions, check that these settings in <kbd>Rates</kbd> suit you.</p>
+<div class="scroll"><table>
+<thead><tr><th>Setting</th><th>Meaning</th><th>Starts as</th></tr></thead>
+<tbody>
+<tr><td>Nominal rate</td><td>The yearly rate before compounding.</td><td>3%</td></tr>
+<tr><td>AER</td><td>The yearly rate including compounding. Change either rate and the other updates.</td><td>About 3.04%</td></tr>
+<tr><td>Payment schedule</td><td>How often interest is added and payments are made: annual, semiannual, quarterly, monthly, weekly or daily.</td><td>Monthly</td></tr>
+<tr><td>Payment due</td><td><em>In arrears</em> means at the end of each period, <em>in advance</em> at the start.</td><td>In arrears</td></tr>
+</tbody>
+</table></div>
+
+<h3 id="tvm">Loans, savings and investments</h3>
+<p>A <strong>term</strong> is counted in payment periods, not years. With monthly payments, 5 years is 60.</p>
+<div class="flow">
+<p>A 10,000 loan over 5 years: <kbd>loan payment</kbd> <kbd>10000</kbd> <kbd>;</kbd> <kbd>60</kbd> <kbd>=</kbd> → <span class="result">179.69</span> a month</p>
+</div>
+<div class="flow">
+<p>Saving 100 a month for 10 years: <kbd>future value of annuity</kbd> <kbd>100</kbd> <kbd>;</kbd> <kbd>120</kbd> <kbd>=</kbd> → <span class="result">13,974.14</span></p>
+</div>
+<p>All examples use the starting settings above.</p>
+<div class="scroll"><table>
+<thead><tr><th>You want to know</th><th>Function</th><th>First value</th><th>Second value</th></tr></thead>
+<tbody>
+<tr><td>Loan repayment each period</td><td>loan payment</td><td>Amount borrowed</td><td>Term</td></tr>
+<tr><td>How much you can borrow</td><td>loan amount</td><td>Payment</td><td>Term</td></tr>
+<tr><td>How long to repay a loan</td><td>loan term</td><td>Amount borrowed</td><td>Payment</td></tr>
+<tr><td>What regular saving grows to</td><td>future value of annuity</td><td>Payment</td><td>Term</td></tr>
+<tr><td>What to save each period to reach a target</td><td>annuity payment</td><td>Target</td><td>Term</td></tr>
+<tr><td>How long to reach a target by saving</td><td>annuity term</td><td>Target</td><td>Payment</td></tr>
+<tr><td>What a lump sum grows to</td><td>future value of investment</td><td>Amount now</td><td>Term</td></tr>
+<tr><td>What to invest now to reach a target</td><td>present value of investment</td><td>Target</td><td>Term</td></tr>
+<tr><td>How long a lump sum takes to reach a target</td><td>investment term</td><td>Amount now</td><td>Target</td></tr>
+<tr><td>Interest earned, compounded</td><td>compound interest</td><td>Amount now</td><td>Term</td></tr>
+<tr><td>Interest earned, not compounded</td><td>simple interest</td><td>Amount now</td><td>Term</td></tr>
+</tbody>
+</table></div>
+
+<h3 id="perpetuity">Payments that never end</h3>
+<p>For payments that continue indefinitely, you only need to enter one value.</p>
+<div class="flow"><p>Monthly income from 20,000: <kbd>perpetuity payment</kbd> <kbd>20000</kbd> <kbd>=</kbd> → <span class="result">50.00</span></p></div>
+<p><kbd>present value of perpetuity</kbd> does the reverse: enter the payment to find the amount needed.</p>
+
+<h3 id="periods">Periods and years</h3>
+<p>To convert between payment periods and years, enter the number and then press the button.</p>
+<div class="flow"><p><kbd>18</kbd> <kbd>periods → years</kbd> → <span class="result">1.50</span></p></div>
+<div class="flow"><p><kbd>5</kbd> <kbd>years → periods</kbd> → <span class="result">60.00</span></p></div>
+
+<h3 id="cashflow">Net present value and internal rate of return</h3>
+<p>Save each cash flow to <a href="#history">memory</a> in order, one per payment period. Use Minus for money going out. The results appear under <strong>Cash flow</strong> in memory.</p>
+<p>Every value in memory counts as a cash flow, so clear memory before you start, and don't sort it, because the order matters.</p>
+<ul>
+  <li>The first value counts as happening today, so it isn't discounted.</li>
+  <li>Net present value uses your interest rate settings.</li>
+  <li>Internal rate of return is shown as a yearly rate, based on the payment schedule.</li>
+</ul>
+<div class="flow"><p>Annual schedule at 10%: save -50, 110 and 121 → net present value <span class="result">150.00</span></p></div>
+</section>
+
+<section id="currency">
+<h2><img class="calc-icon" src="../assets/currency.png" alt="" width="32" height="32">Currency converter</h2>
+<p>Choose the currency to convert from and the one to convert to, then type an amount. The swap button (↑↓) switches them round.</p>
+<p>Exchange rates don't update automatically, so press <strong>Sync</strong> at the top when you want the latest (on phones, the refresh button). The app tells you how old your rates are. Without a connection it keeps using the last rates it has.</p>
+<p>If you often convert the same amounts, save them: open <strong>Favourites</strong> (the <kbd>Fav.</kbd> button in a narrow window) and choose <strong>Add to Favourites</strong>. Select one to bring it back. To delete one, right-click it in Windows, or swipe it on a phone. Favourites update when you sync.</p>
+<p>Rates are for information only and aren't financial advice.</p>
+</section>
+
+<section id="keyboard">
+<h2>Keyboard shortcuts (Windows)</h2>
+<div class="scroll"><table>
+<thead><tr><th>Keys</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td><kbd>0</kbd> – <kbd>9</kbd></td><td>Digits</td></tr>
+<tr><td><kbd>.</kbd> or <kbd>,</kbd></td><td>Decimal point</td></tr>
+<tr><td><kbd>+</kbd> <kbd>-</kbd> <kbd>*</kbd> <kbd>/</kbd></td><td>Add, subtract, multiply, divide</td></tr>
+<tr><td><kbd>=</kbd> or <kbd>Enter</kbd></td><td>Equals</td></tr>
+<tr><td><kbd>;</kbd></td><td>Next value of a function</td></tr>
+<tr><td><kbd>(</kbd> or <kbd>[</kbd></td><td>Open bracket</td></tr>
+<tr><td><kbd>)</kbd> or <kbd>]</kbd></td><td>Close bracket</td></tr>
+<tr><td><kbd>^</kbd></td><td>Power (xⁿ)</td></tr>
+<tr><td><kbd>%</kbd></td><td>Percent</td></tr>
+<tr><td><kbd>!</kbd></td><td>Factorial (Scientific and Programmer)</td></tr>
+<tr><td><kbd>Shift</kbd> + <kbd>E</kbd></td><td>×10ⁿ, or the hex digit E in Programmer</td></tr>
+<tr><td><kbd>Shift</kbd> + <kbd>A</kbd> – <kbd>F</kbd></td><td>Hex digits (Programmer)</td></tr>
+<tr><td><kbd>Backspace</kbd></td><td>Delete the last digit</td></tr>
+<tr><td><kbd>Delete</kbd></td><td>Clear</td></tr>
+<tr><td><kbd>Ctrl</kbd> + <kbd>C</kbd> / <kbd>V</kbd></td><td>Copy, paste</td></tr>
+<tr><td><kbd>Alt</kbd> + <kbd>←</kbd></td><td>Go back</td></tr>
+<tr><td><kbd>A</kbd> – <kbd>Z</kbd></td><td>Search for a function by name</td></tr>
+<tr><td><kbd>Esc</kbd></td><td>Close the function search</td></tr>
+</tbody>
+</table></div>
+<p>There's no need to hunt for a function: just start typing its name, such as "log". Press <kbd>Enter</kbd> for the first match, or use the arrow keys to pick another.</p>
+<p>These shortcuts are designed for US and UK keyboards; some may differ on other layouts.</p>
+</section>
+
+<section id="settings">
+<h2>Settings</h2>
+<div class="scroll"><table>
+<thead><tr><th>Setting</th><th>What it does</th><th>Applies to</th></tr></thead>
+<tbody>
+<tr><td>Theme</td><td>Light, dark or follow the system. In Windows it needs any in-app purchase and takes effect next time you start the app. In Android it applies straight away. Not on iPhone.</td><td>Whole app</td></tr>
+<tr><td>Operator precedence</td><td>Multiply and divide before adding and subtracting. On by default.</td><td>All calculators</td></tr>
+<tr><td>Digit grouping</td><td>Separators, such as 1,234,567.</td><td>All calculators</td></tr>
+<tr><td>Number format</td><td>Automatic, fixed point, scientific or engineering. To set decimal places or remove trailing zeros, first choose something other than Automatic.</td><td>Scientific, Units</td></tr>
+<tr><td>Financial decimal places</td><td>Two by default, with an option to remove trailing zeros.</td><td>Financial, Currency</td></tr>
+</tbody>
+</table></div>
+</section>
+
+<section id="help">
+<h2>Purchases and problems</h2>
+<h3 id="purchases">Why is a calculator locked?</h3>
+<p>Financial and Currency need an in-app purchase. You can buy either one, or Premium for both, under <strong>Get more features</strong>. In Windows, any purchase also unlocks the theme setting.</p>
+<div class="mobile"><p><strong>iPhone:</strong> if a purchase is missing after reinstalling or changing phone, use <strong>Restore</strong> on that page.</p></div>
+<h3 id="errors">Error messages</h3>
+<div class="scroll"><table>
+<thead><tr><th>Message</th><th>Likely cause</th></tr></thead>
+<tbody>
+<tr><td>Cannot divide by zero</td><td>Something divides by zero. Scientific and Units show infinity instead.</td></tr>
+<tr><td>Invalid argument</td><td>A value the function can't use, such as a negative factorial in Programmer or a term of zero.</td></tr>
+<tr><td>Result is out of scope</td><td>The answer is too large for this calculator.</td></tr>
+<tr><td>Update failed</td><td>Exchange rates couldn't be downloaded. Check your connection.</td></tr>
+</tbody>
+</table></div>
+<h3 id="support">Still stuck?</h3>
+<p>If you can't find an answer here, email <a href="mailto:calculator2@outlook.com">calculator2@outlook.com</a> and describe what happened.</p>
+</section>
+</main>
+</div>
+<footer>© Richard Walters</footer>
+<script src="../assets/guide.js"></script>
+</body>
+</html>
